@@ -1,0 +1,30 @@
+{
+  "name": "Leave Manager",
+  "slug": "leave-manager",
+  "description": "Request time off, manager approves, team calendar shows who's away — powered by Commander Tables and Calendar",
+  "category": "tool",
+  "framework": "react",
+  "tags": ["react", "typescript", "leave", "pto", "vacation", "time-off", "hr", "absence"],
+  "is_featured": true,
+  "difficulty": "beginner",
+  "estimated_time": "2-3 hours",
+  "commander_tools": ["Tables", "Calendar", "Metrics"],
+  "app_type": "ex",
+  "sections": [
+    { "id": "request-leave", "name": "Request Leave", "purpose": "Leave form with type, dates, half-day support, and balance preview" },
+    { "id": "team-calendar", "name": "Team Calendar", "purpose": "Month view showing who's away, colour-coded by leave type" },
+    { "id": "approvals", "name": "Approval Queue", "purpose": "Manager view of pending requests with approve/reject and team coverage" },
+    { "id": "balances", "name": "Leave Balances", "purpose": "Per-person, per-type tracking with progress bars and carry-over" },
+    { "id": "reports", "name": "Reports & Admin", "purpose": "Annual summary, utilisation report, upcoming leave, CSV export" }
+  ],
+  "design": {
+    "colorPalette": "Calming — emerald (#059669) primary, blue for approved, red for rejected, yellow for pending",
+    "typography": "Geist sans-serif, clear calendar dates, prominent balance numbers",
+    "mood": "Organised, calm, transparent"
+  },
+  "what_you_build": "A leave management app with requests, approvals, team calendar, and balance tracking. Replaces Timetastic and BambooHR.",
+  "starter_prompt": "I want to build a leave manager using the WaymakerOS Leave Manager blueprint. Use host_blueprint_get with blueprint_id \"leave-manager\" to get the full blueprint, then guide me through building it.",
+  "seo_title": "Leave Manager App Template — Build with AI | WaymakerOS",
+  "seo_description": "Build a custom leave management system with requests, approvals, team calendar, and balances. Replaces Timetastic — built on your data.",
+  "seo_keywords": ["leave management app template", "PTO tracker builder", "team leave calendar app"]
+}
